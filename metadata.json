@@ -1,0 +1,6 @@
+{
+  "name": "No Sofá da História",
+  "description": "Talk show interativo onde você entrevista grandes personalidades da história na gíria popular brasileira sobre temas do mundo atual.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
